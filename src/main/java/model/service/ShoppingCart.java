@@ -1,5 +1,5 @@
 package model.service;
-
+//коммент чтобы были изменения в файле для коммита
 import model.Food;
 import model.Discountable;
 
